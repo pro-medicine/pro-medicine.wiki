@@ -4,4 +4,4 @@ Welcome to the pro-medicine wiki!
 
 [Mock 인증 사용 가이드](https://github.com/pro-medicine/pro-medicine/wiki/%EC%95%BD%EC%8F%99-%EA%B0%9C%EB%B0%9C%EC%9A%A9-Mock-%EC%9D%B8%EC%A6%9D-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C(%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83,-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85))
 
-[ㅁ](https://github.com/pro-medicine/pro-medicine/wiki/AWS-EC2---Docker-Compose-%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
+[AWS EC2   Docker Compose 서버 배포 가이드](https://github.com/pro-medicine/pro-medicine/wiki/AWS-EC2---Docker-Compose-%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
