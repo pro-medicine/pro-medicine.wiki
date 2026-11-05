@@ -1,5 +1,7 @@
 [약쏙 AI](#top) [한 장 요약](#summary) [V1 설문](#v1)[V2 맞춤 질문](#v2)[V3 제품](#v3) [V4 대화창](#v4)[V5 보안](#v5)[전체 흐름](#all)
 
+https://claude.ai/artifact/3kKZ6ReRH3SJ67sj7hFwSx
+
 약쏙 · AI 기능 흐름도 · 2026-11-01 설계서 기준
 
 # 약쏙 AI는 이렇게 돌아가요
